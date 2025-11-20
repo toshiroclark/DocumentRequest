@@ -459,7 +459,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="../admin_profile/admin_requests.php" class="nav-link">
+                    <a href="admin_requests.php" class="nav-link">
                         <i class="fas fa-file"></i> Document Requests
                     </a>
                 </li>
