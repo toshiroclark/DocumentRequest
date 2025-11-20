@@ -400,9 +400,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
 <body>
     <div class="container-wrapper">
         <!-- Sidebar -->
-      
+    
         <?php
-          include '../components/sidebar.php';
+            include '../components/sidebar.php';
         ?>
 
         <!-- Main Content -->

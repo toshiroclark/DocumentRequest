@@ -14,7 +14,8 @@ $result = mysqli_query($conn, $query);
 $user = mysqli_fetch_assoc($result);
 
 // Get all requests
-$requests_query = "SELECT r.*, u.full_name FROM requests r LEFT JOIN users u ON r.user_id = u.id ORDER BY r.created_at DESC";
+$requests_query = "SELECT * FROM requests ORDER BY created_at DESC";
+
 $requests_result = mysqli_query($conn, $requests_query);
 $requests = ($requests_result) ? mysqli_fetch_all($requests_result, MYSQLI_ASSOC) : [];
 
@@ -342,7 +343,7 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
         <!-- Sidebar -->
         <div class="sidebar">
             <div class="logo-section">
-                <img src="ccdi_logo.png" alt="CVSU Logo">
+                <img src="../images/ccdi_logo.png" alt="CVSU Logo">
             </div>
 
             <div class="user-profile">

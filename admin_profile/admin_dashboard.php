@@ -441,7 +441,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
         <!-- Sidebar -->
         <div class="sidebar">
             <div class="logo-section">
-                <img src="ccdi_logo.png" alt="CVSU Logo">
+                <img src="../images/ccdi_logo.png" alt="CVSU Logo">
             </div>
 
             <div class="user-profile">
@@ -459,7 +459,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="admin_requests.php" class="nav-link">
+                    <a href="../admin_profile/admin_requests.php" class="nav-link">
                         <i class="fas fa-file"></i> Document Requests
                     </a>
                 </li>
@@ -470,7 +470,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
                 </li>
             </ul>
 
-            <a href="logout.php" class="logout-btn">
+            <a href="../logout.php" class="logout-btn">
                 <i class="fas fa-sign-out-alt"></i> Log Out
             </a>
         </div>
@@ -532,7 +532,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
             </div>
 
             <div class="footer">
-                CvSU Website | © Copyright 2024 Cavite State University - Indang | Document Request System
+                CCDI Website | © Copyright 2025 Computer Communication Development Institute | Document Request System
             </div>
         </div>
     </div>
