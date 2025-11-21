@@ -48,7 +48,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 50%, #3db870 100%);
+            background: linear-gradient(135deg, #ffcd03 0%, #ffcd03 50%, #ffcd03 100%);
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -76,8 +76,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 display: block;
             }
         }
- 
-
         .left-section h1 {
             font-size: 32px;
             margin-bottom: 15px;
@@ -120,12 +118,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
 
         .tab-button.active {
-            color: #1b7545;
-            border-bottom-color: #1b7545;
+            color: #1177d1;
+            border-bottom-color: #1177d1;
         }
 
         .tab-button:hover {
-            color: #2a9d5f;
+            color: #1177d1;
         }
 
         .form-group {
@@ -152,7 +150,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
         .form-group input:focus {
             outline: none;
-            border-color: #1b7545;
+            border-color: #1177d1;
             box-shadow: 0 0 0 3px rgba(27, 117, 69, 0.1);
         }
 
@@ -169,7 +167,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         .login-button {
             width: 100%;
             padding: 14px;
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background: linear-gradient(135deg, #1177d1 0%, #1177d1 100%);
             color: white;
             border: none;
             border-radius: 8px;
@@ -197,7 +195,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
 
         .help-text a {
-            color: #1b7545;
+            color: #1177d1;
             text-decoration: none;
             font-weight: 600;
         }
@@ -207,7 +205,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
 
         .heading {
-            color: #1b7545;
+            color: #1177d1;
             font-size: 20px;
             font-weight: 700;
             margin-bottom: 5px;
@@ -230,7 +228,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <div class="logo">
                 <img src="images/ccdi_logo.png" alt="CCDI Logo" style="width: 100px; height: 200%">
             </div>
-            <h1>Online Document Request System</h1>
+            <h1 style="color: #1177d1">Online Document Request System</h1>
             <p>Computer Communication Development Institure, <br>Online Document Request System</p>
         </div>
 

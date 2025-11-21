@@ -82,11 +82,11 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
             min-height: 100vh;
         }
 
-        .sidebar {
+         .sidebar {
             width: 250px;
-            background: white;
+            background: #1076d1;
             padding: 30px 20px;
-            border-right: 1px solid #e0e0e0;
+            border-right: 1px solid #1076d1;
             display: flex;
             flex-direction: column;
         }
@@ -113,7 +113,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
             width: 80px;
             height: 80px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: white;
             margin: 0 auto 15px;
             display: flex;
             align-items: center;
@@ -124,14 +124,14 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
         .user-name {
             font-size: 16px;
             font-weight: 600;
-            color: #333;
+            color: white;
             margin-bottom: 5px;
         }
 
         .user-role {
             display: inline-block;
-            background: #ffc107;
-            color: #333;
+            background: #a41d31;
+            color: white;
             padding: 5px 12px;
             border-radius: 20px;
             font-size: 12px;
@@ -144,28 +144,30 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
             margin-bottom: 20px;
         }
 
+        
+
         .nav-item {
             margin-bottom: 15px;
         }
 
-        .nav-link {
+       .nav-link {
             display: block;
             padding: 12px 15px;
-            color: #666;
+            color: white;
             text-decoration: none;
             border-radius: 8px;
             transition: all 0.3s ease;
             font-size: 14px;
         }
 
+        .nav-link:hover {
+            background: #f0f0f0;
+            color: #a41d31;
+        }
+
         .nav-link.active {
             background: #1b7545;
             color: white;
-        }
-
-        .nav-link:hover {
-            background: #f0f0f0;
-            color: #1b7545;
         }
 
         .logout-btn {
@@ -174,8 +176,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
             gap: 10px;
             width: 100%;
             padding: 12px 15px;
-            background: #fff3cd;
-            color: #333;
+            background: #a41d31;
+            color: white;
             border: none;
             border-radius: 8px;
             cursor: pointer;
@@ -202,13 +204,13 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
             font-weight: 700;
             color: #333;
             margin-bottom: 10px;
-            border-bottom: 3px solid #1b7545;
+            border-bottom: 3px solid #a41d31;
             padding-bottom: 10px;
         }
 
         .notification-icon {
             font-size: 24px;
-            color: #1b7545;
+            color: #a41d31;
             cursor: pointer;
         }
 
@@ -220,7 +222,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
         }
 
         .profile-header {
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: #a41d31;
             color: white;
             padding: 40px 30px;
             display: flex;
@@ -345,7 +347,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
         }
 
         .btn-primary {
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: #a41d31;
             color: white;
         }
 

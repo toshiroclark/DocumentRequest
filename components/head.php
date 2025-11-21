@@ -22,9 +22,9 @@
 
         .sidebar {
             width: 250px;
-            background: white;
+            background: #1076d1;
             padding: 30px 20px;
-            border-right: 1px solid #e0e0e0;
+            border-right: 1px solid #1076d1;
             display: flex;
             flex-direction: column;
         }
@@ -51,7 +51,7 @@
             width: 80px;
             height: 80px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: white;
             margin: 0 auto 15px;
             display: flex;
             align-items: center;
@@ -62,14 +62,14 @@
         .user-name {
             font-size: 16px;
             font-weight: 600;
-            color: #333;
+            color: white;
             margin-bottom: 5px;
         }
 
         .user-role {
             display: inline-block;
-            background: #ffc107;
-            color: #333;
+            background: #a41d31;
+            color: white;
             padding: 5px 12px;
             border-radius: 20px;
             font-size: 12px;
@@ -89,7 +89,7 @@
         .nav-link {
             display: block;
             padding: 12px 15px;
-            color: #666;
+            color: white;
             text-decoration: none;
             border-radius: 8px;
             transition: all 0.3s ease;
@@ -98,7 +98,7 @@
 
         .nav-link:hover {
             background: #f0f0f0;
-            color: #1b7545;
+            color: #a41d31;
         }
 
         .nav-link.active {
@@ -112,8 +112,8 @@
             gap: 10px;
             width: 100%;
             padding: 12px 15px;
-            background: #fff3cd;
-            color: #333;
+            background: #a41d31;
+            color: white;
             border: none;
             border-radius: 8px;
             cursor: pointer;
@@ -165,12 +165,12 @@
 
         .notification-icon {
             font-size: 24px;
-            color: #1b7545;
+            color: #a41d31;
             cursor: pointer;
         }
 
         .hero-section {
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background: linear-gradient(135deg, #a41d31 0%, #a41d31 100%);
             color: white;
             padding: 40px;
             border-radius: 15px;
@@ -193,8 +193,8 @@
         }
 
         .request-btn {
-            background: white;
-            color: #1b7545;
+            background: #1177d1;
+            color: white;
             padding: 12px 30px;
             border: none;
             border-radius: 8px;
@@ -280,7 +280,7 @@
             font-size: 16px;
             font-weight: 700;
             color: white;
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background: linear-gradient(135deg, #a41d31 0%, #a41d31 100%);
             padding: 15px 20px;
             margin: -25px -25px 15px -25px;
             border-radius: 15px 15px 0 0;

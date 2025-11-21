@@ -100,9 +100,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
 
         .sidebar {
             width: 250px;
-            background: white;
+            background: #1076d1;
             padding: 30px 20px;
-            border-right: 1px solid #e0e0e0;
+            border-right: 1px solid #1076d1;
             display: flex;
             flex-direction: column;
         }
@@ -129,32 +129,30 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
             width: 80px;
             height: 80px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: white;
             margin: 0 auto 15px;
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 40px;
-            color: white;
         }
 
         .user-name {
             font-size: 16px;
             font-weight: 600;
-            color: #333;
+            color: white;
             margin-bottom: 5px;
         }
 
         .user-role {
             display: inline-block;
-            background: #ffc107;
-            color: #333;
+            background: #a41d31;
+            color: white;
             padding: 5px 12px;
             border-radius: 20px;
             font-size: 12px;
             font-weight: 600;
         }
-
         .nav-menu {
             flex: 1;
             list-style: none;
@@ -168,7 +166,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
         .nav-link {
             display: block;
             padding: 12px 15px;
-            color: #666;
+            color: white;
             text-decoration: none;
             border-radius: 8px;
             transition: all 0.3s ease;
@@ -176,7 +174,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
         }
 
         .nav-link.active {
-            background: #1b7545;
+            background: #a41d31;
             color: white;
         }
 
@@ -191,8 +189,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
             gap: 10px;
             width: 100%;
             padding: 12px 15px;
-            background: #fff3cd;
-            color: #333;
+            background: #a41d31;
+            color: white;
             border: none;
             border-radius: 8px;
             cursor: pointer;
@@ -228,7 +226,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
         }
 
         .view-requests-btn {
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: #a41d31;
             color: white;
             padding: 12px 30px;
             border: none;
@@ -262,8 +260,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
         }
 
         .card-header {
-            background: linear-gradient(135deg, #ffc107 0%, #ffb300 100%);
-            color: #333;
+            background-color: #a41d31;
+            color: white;
             padding: 15px 20px;
             margin: -25px -25px 15px -25px;
             border-radius: 15px 15px 0 0;
@@ -300,8 +298,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
         }
 
         .btn-edit {
-            background: #ffc107;
-            color: #333;
+            background: #a41d31;
+            color: white;
         }
 
         .btn-edit:hover {
@@ -309,7 +307,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
         }
 
         .btn-publish {
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: #a41d31;
             color: white;
         }
 
@@ -464,7 +462,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['update_transaction']))
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="admin_account.php" class="nav-link">
+                    <a href="../admin_profile/account.php" class="nav-link">
                         <i class="fas fa-user-cog"></i> Account
                     </a>
                 </li>

@@ -53,7 +53,7 @@ $transaction = ($transaction_result) ? mysqli_fetch_assoc($transaction_result) :
         <!-- Sidebar -->
         
         <?php
-          include '../components/sidebar.php'
+            include '../components/sidebar.php'
         ?>
 
         <!-- Main Content -->
@@ -62,7 +62,7 @@ $transaction = ($transaction_result) ? mysqli_fetch_assoc($transaction_result) :
                 <div class="header-title">
                     <p>Computer Communication Development Institute Document Request System</p>
                     <h1>REQUEST ACADEMIC DOCUMENTS WITH EASE</h1>
-                    <span>Request your Academic Records from the University Online.</span>
+                    <span>Request your Academic Records from the School Online.</span>
                 </div>
                 <div class="notification-icon">
                     <i class="fas fa-bell"></i>
@@ -139,7 +139,7 @@ $transaction = ($transaction_result) ? mysqli_fetch_assoc($transaction_result) :
             </div>
 
             <div class="footer">
-                CvSU Website | © Copyright 2024 Cavite State University - Indang | Document Request System
+                CCDI Website | © Copyright 2025 Computer Communication Development Institute | Document Request System
             </div>
         </div>
     </div>

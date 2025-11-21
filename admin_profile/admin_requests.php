@@ -67,12 +67,11 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
             display: flex;
             min-height: 100vh;
         }
-
         .sidebar {
             width: 250px;
-            background: white;
+            background: #1076d1;
             padding: 30px 20px;
-            border-right: 1px solid #e0e0e0;
+            border-right: 1px solid #1076d1;
             display: flex;
             flex-direction: column;
         }
@@ -99,32 +98,30 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
             width: 80px;
             height: 80px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: white;
             margin: 0 auto 15px;
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 40px;
-            color: white;
         }
 
         .user-name {
             font-size: 16px;
             font-weight: 600;
-            color: #333;
+            color: white;
             margin-bottom: 5px;
         }
 
         .user-role {
             display: inline-block;
-            background: #ffc107;
-            color: #333;
+            background: #a41d31;
+            color: white;
             padding: 5px 12px;
             border-radius: 20px;
             font-size: 12px;
             font-weight: 600;
         }
-
         .nav-menu {
             flex: 1;
             list-style: none;
@@ -138,7 +135,7 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
         .nav-link {
             display: block;
             padding: 12px 15px;
-            color: #666;
+            color: white;
             text-decoration: none;
             border-radius: 8px;
             transition: all 0.3s ease;
@@ -146,7 +143,7 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
         }
 
         .nav-link.active {
-            background: #1b7545;
+            background: #a41d31;
             color: white;
         }
 
@@ -161,8 +158,8 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
             gap: 10px;
             width: 100%;
             padding: 12px 15px;
-            background: #fff3cd;
-            color: #333;
+            background: #a41d31;
+            color: white;
             border: none;
             border-radius: 8px;
             cursor: pointer;
@@ -171,6 +168,7 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
             text-decoration: none;
             text-align: left;
         }
+
 
         .main-content {
             flex: 1;
@@ -221,11 +219,11 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
         table {
             width: 100%;
             border-collapse: collapse;
-            font-size: 11px;
-        }
+                font-size: 11px;
+            }
 
         table thead {
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: #a41d31;
             color: white;
         }
 
@@ -356,23 +354,23 @@ $paginated_requests = array_slice($requests, $offset, $per_page);
 
             <ul class="nav-menu">
                 <li class="nav-item">
-                    <a href="admin_dashboard.php" class="nav-link">
+                    <a href="../admin_profile/admin_dashboard.php" class="nav-link">
                         <i class="fas fa-home"></i> Dashboard
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="admin_requests.php" class="nav-link active">
+                    <a href="../admin_profile/admin_requests.php" class="nav-link active">
                         <i class="fas fa-file"></i> Document Requests
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="admin_account.php" class="nav-link">
+                    <a href="../admin_profile/account.php" class="nav-link">
                         <i class="fas fa-user-cog"></i> Account
                     </a>
                 </li>
             </ul>
 
-            <a href="logout.php" class="logout-btn">
+            <a href="../logout.php" class="logout-btn">
                 <i class="fas fa-sign-out-alt"></i> Log Out
             </a>
         </div>

@@ -20,11 +20,11 @@
             min-height: 100vh;
         }
 
-        .sidebar {
+         .sidebar {
             width: 250px;
-            background: white;
+            background: #1076d1;
             padding: 30px 20px;
-            border-right: 1px solid #e0e0e0;
+            border-right: 1px solid #1076d1;
             display: flex;
             flex-direction: column;
         }
@@ -51,7 +51,7 @@
             width: 80px;
             height: 80px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: white;
             margin: 0 auto 15px;
             display: flex;
             align-items: center;
@@ -62,14 +62,14 @@
         .user-name {
             font-size: 16px;
             font-weight: 600;
-            color: #333;
+            color: white;
             margin-bottom: 5px;
         }
 
         .user-role {
             display: inline-block;
-            background: #ffc107;
-            color: #333;
+            background: #a41d31;
+            color: white;
             padding: 5px 12px;
             border-radius: 20px;
             font-size: 12px;
@@ -89,21 +89,21 @@
         .nav-link {
             display: block;
             padding: 12px 15px;
-            color: #666;
+            color: white;
             text-decoration: none;
             border-radius: 8px;
             transition: all 0.3s ease;
             font-size: 14px;
         }
 
+        .nav-link:hover {
+            background: #f0f0f0;
+            color: #a41d31;
+        }
+
         .nav-link.active {
             background: #1b7545;
             color: white;
-        }
-
-        .nav-link:hover {
-            background: #f0f0f0;
-            color: #1b7545;
         }
 
         .logout-btn {
@@ -112,15 +112,20 @@
             gap: 10px;
             width: 100%;
             padding: 12px 15px;
-            background: #fff3cd;
-            color: #333;
+            background: #a41d31;
+            color: white;
             border: none;
             border-radius: 8px;
             cursor: pointer;
             font-size: 14px;
             font-weight: 600;
+            transition: all 0.3s ease;
             text-decoration: none;
             text-align: left;
+        }
+
+        .logout-btn:hover {
+            background: #ffc107;
         }
 
         .main-content {
@@ -137,7 +142,7 @@
         }
 
         .form-header {
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+           background-color: #a41d31;
             color: white;
             padding: 15px 20px;
             margin: -30px -30px 30px -30px;
@@ -322,7 +327,7 @@
         }
 
         .btn-primary {
-            background: linear-gradient(135deg, #1b7545 0%, #2a9d5f 100%);
+            background-color: #a41d31;
             color: white;
         }
 
