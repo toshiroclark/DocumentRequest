@@ -43,7 +43,7 @@ $active_filter = 'All Request';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Request History - CVSU</title>
+    <title>Request History - CCDI</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
@@ -143,7 +143,7 @@ $active_filter = 'All Request';
         }
 
         .nav-link.active {
-            background: #1b7545;
+            background: #a41d31;
             color: white;
         }
 
@@ -422,7 +422,7 @@ $active_filter = 'All Request';
             </div>
 
             <div class="footer">
-                CvSU Website | © Copyright 2025 Computer Communication Development Institute | Document Request System
+                CCDI Website | © Copyright 2025 Computer Communication Development Institute | Document Request System
             </div>
         </div>
     </div>

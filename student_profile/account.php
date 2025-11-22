@@ -63,7 +63,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Account Settings - CVSU</title>
+    <title>Account Settings - CCDI</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
@@ -150,7 +150,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
             margin-bottom: 15px;
         }
 
-       .nav-link {
+        .nav-link {
             display: block;
             padding: 12px 15px;
             color: white;
@@ -164,12 +164,11 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['change_password'])) {
             background: #f0f0f0;
             color: #a41d31;
         }
-
         .nav-link.active {
-            background: #1b7545;
+            background: #a41d31;
             color: white;
         }
-
+        
         .logout-btn {
             display: flex;
             align-items: center;

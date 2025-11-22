@@ -96,14 +96,14 @@
             font-size: 14px;
         }
 
-        .nav-link:hover {
-            background: #f0f0f0;
-            color: #a41d31;
+        .nav-link.active {
+            background: #a41d31;
+            color: white;
         }
 
-        .nav-link.active {
-            background: #1b7545;
-            color: white;
+        .nav-link:hover {
+            background: #f0f0f0;
+            color: #1b7545;
         }
 
         .logout-btn {

@@ -42,7 +42,7 @@ $documents = [
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Available Documents - CVSU</title>
+    <title>Available Documents - CCDI</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
@@ -142,7 +142,7 @@ $documents = [
         }
 
         .nav-link.active {
-            background: #1b7545;
+            background: #a41d31;
             color: white;
         }
 
